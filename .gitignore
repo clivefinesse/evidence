@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+verification_report.md
+.evidence_pack.zip

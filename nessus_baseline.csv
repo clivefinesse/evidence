@@ -1,0 +1,4 @@
+plugin_id,severity,plugin_name,host,port,protocol
+10001,High,Outdated SSH server,10.0.0.42,22,tcp
+10002,Medium,HTTP header missing X-Frame,10.0.0.42,80,tcp
+10003,Low,Weak TLS cipher,10.0.0.42,443,tcp
